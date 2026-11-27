@@ -281,9 +281,6 @@ Exploring real-time AI systems using:
 
 | Organization | Certification |
 |:---:|:---|
-| 🟢 NVIDIA | Deploying RAG Pipelines for Production at Scale |
-| 🟢 NVIDIA | Building Real-Time Video AI Applications |
-| 🟢 NVIDIA | Getting Started with Deep Learning |
 | 🔵 NPTEL | Cloud Computing |
 | 🔵 NPTEL | Internet of Things |
 
