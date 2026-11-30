@@ -69,11 +69,13 @@ learning:
 ## `02` — TECHNOLOGY ECOSYSTEM
 
 ### ⚡ Programming Languages
+
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,mysql&theme=dark"/>
 </div>
 
 ### 🤖 Generative AI & Agentic AI
+
 <div align="center">
 <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge"/>
@@ -86,6 +88,7 @@ learning:
 </div>
 
 ### 🧠 Machine Learning & Deep Learning
+
 <div align="center">
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark"/>
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
@@ -94,6 +97,7 @@ learning:
 </div>
 
 ### 👁️ Computer Vision & Video AI
+
 <div align="center">
 <img src="https://img.shields.io/badge/NVIDIA-DeepStream-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
 <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
@@ -105,6 +109,7 @@ learning:
 **Areas:** Real-Time Video Analytics • Object Detection • Multi-Object Tracking • Person Analytics • Image Processing
 
 ### 🌐 Backend, Database & Cloud
+
 <div align="center">
 <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,mongodb,mysql,postgres,aws,docker&theme=dark"/>
 </div>
@@ -112,6 +117,7 @@ learning:
 **Technologies:** FastAPI • REST APIs • MongoDB • PostgreSQL • AWS • Data Pipelines
 
 ### 🔧 Developer Tools
+
 <div align="center">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,figma&theme=dark"/>
 </div>
@@ -120,73 +126,18 @@ learning:
 
 ---
 
-## `03` — ENGINEERING INTERESTS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧬 Generative AI
-
-- Large Language Models
-- Retrieval-Augmented Generation
-- AI Agent Architectures
-- MCP & Tool Calling
-- Semantic Search
-- Embedding-Based Retrieval
-
-</td>
-<td width="50%" valign="top">
-
-### 👁️ Intelligent Vision Systems
-
-- NVIDIA DeepStream
-- PyTorch
-- Object Detection
-- Multi-Object Tracking
-- Person Analytics
-- Video Intelligence
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💻 Software Engineering
-
-- Java & Python Development
-- Data Structures & Algorithms
-- OOP & Problem Solving
-- REST API Development
-- Backend Architecture
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Data & Intelligence
-
-- NumPy & Pandas
-- Data Analysis
-- Data Processing
-- Machine Learning
-- Intelligent Automation
-
-</td>
-</tr>
-</table>
-
----
-
-## `04` — CODING PERFORMANCE
+## `03` — CODING PERFORMANCE
 
 <div align="center">
 
 ### 🧩 LeetCode Profile
+
 <a href="https://leetcode.com/u/YUVASHRI_01/">
 <img width="48%" src="https://leetcard.jacoblin.cool/YUVASHRI_01?theme=dark&font=Nunito&ext=heatmap" alt="LeetCode Statistics"/>
 </a>
 
 ### 🏆 LeetCode Badges
+
 <a href="https://leetcode.com/u/YUVASHRI_01/">
 <img width="55%" src="https://leetcode-badge-showcase.vercel.app/api?username=YUVASHRI_01&animated=true&theme=tokyonight" alt="LeetCode Badges"/>
 </a>
@@ -197,7 +148,7 @@ learning:
 
 ---
 
-## `05` — GITHUB ANALYTICS
+## `04` — GITHUB ANALYTICS
 
 <div align="center">
 
@@ -212,7 +163,7 @@ learning:
 
 ---
 
-## `06` — CONTRIBUTION GRAPH
+## `05` — CONTRIBUTION GRAPH
 
 <div align="center">
 
@@ -224,7 +175,7 @@ learning:
 
 ---
 
-## `07` — ACHIEVEMENTS & RECOGNITION
+## `06` — ACHIEVEMENTS & RECOGNITION
 
 <div align="center">
 
@@ -242,7 +193,7 @@ learning:
 
 ---
 
-## `08` — CERTIFICATIONS
+## `07` — CERTIFICATIONS
 
 <div align="center">
 
@@ -255,7 +206,7 @@ learning:
 
 ---
 
-## `09` — LET'S CONNECT
+## `08` — LET'S CONNECT
 
 <div align="center">
 
@@ -271,4 +222,3 @@ learning:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:4B0082,100:090979&height=100&section=footer"/>
 
 </div>
-```
