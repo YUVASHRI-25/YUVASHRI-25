@@ -1,4 +1,5 @@
- <!-- ═══════════════════════════════════════════════════════════ -->
+
+<!-- ═══════════════════════════════════════════════════════════ -->
 <!--                    ANIMATED HERO HEADER                    -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
@@ -212,13 +213,23 @@ Exploring real-time AI systems using:
 
 <div align="center">
 
-### 🧩 LeetCode
+### 🧩 LeetCode Profile
 
 <a href="https://leetcode.com/u/YUVASHRI_01/">
-<img width="65%" src="https://leetcard.jacoblin.cool/YUVASHRI_01?theme=dark&font=Nunito&ext=heatmap"/>
+<img width="65%" src="https://leetcard.jacoblin.cool/YUVASHRI_01?theme=dark&font=Nunito&ext=heatmap" alt="LeetCode Statistics"/>
 </a>
 
-**Consistency • Problem Solving • DSA**
+<br/><br/>
+
+### 🏆 LeetCode Badges & Achievements
+
+<a href="https://leetcode.com/u/YUVASHRI_01/">
+<img width="85%" src="https://leetcode-badge-showcase.vercel.app/api?username=YUVASHRI_01&animated=true&theme=tokyonight" alt="My Earned LeetCode Badges"/>
+</a>
+
+<br/><br/>
+
+**Consistency • Problem Solving • DSA • Continuous Learning**
 
 </div>
 
