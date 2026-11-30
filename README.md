@@ -105,27 +105,29 @@ I love exploring emerging technologies, building intelligent applications, and t
 
 <div align="center">
 
-### 🧩 LeetCode
+### 🧩 LeetCode Statistics
 
 <a href="https://leetcode.com/u/YUVASHRI_01/">
-
-<img width="85%" src="https://leetcard.jacoblin.cool/YUVASHRI_01?theme=dark&font=Nunito&ext=heatmap"/>
-
+<img width="85%" src="https://leetcard.jacoblin.cool/YUVASHRI_01?theme=dark&font=Nunito&ext=heatmap" alt="LeetCode Statistics"/>
 </a>
 
 <br/>
 
-### 🏆 LeetCode Badges
+### 🏆 LeetCode Badges & Achievements
 
 <a href="https://leetcode.com/u/YUVASHRI_01/">
-
-<img src="https://img.shields.io/badge/View_My_Badges-LeetCode-orange?style=for-the-badge&logo=leetcode"/>
-
+<img width="80%" src="https://leetcode-badge-showcase.vercel.app/api?username=YUVASHRI_01&animated=true&theme=tokyonight" alt="LeetCode Badges"/>
 </a>
 
 <br/><br/>
 
-**Consistency • Problem Solving • DSA**
+<a href="https://leetcode.com/u/YUVASHRI_01/">
+<img src="https://img.shields.io/badge/VISIT%20MY%20LEETCODE%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+**Consistency • Problem Solving • Data Structures & Algorithms**
 
 </div>
 
