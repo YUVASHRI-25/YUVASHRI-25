@@ -26,25 +26,19 @@
 
 <table>
 <tr>
-<td width="85%" align="center">
+<td align="left">
 
-### 👩‍💻 Computer Science & Engineering Undergraduate
+### 👩‍💻 About Me
 
-I'm a passionate CSE undergraduate interested in building intelligent applications and solving real-world problems through technology. My journey revolves around **Artificial Intelligence, Generative AI, Machine Learning, Computer Vision, and Software Engineering**.
+I'm a Computer Science and Engineering undergraduate passionate about **Artificial Intelligence, Generative AI, Machine Learning, Computer Vision, and Software Development**.
 
-I enjoy exploring emerging technologies, turning ideas into practical solutions, and continuously improving my technical skills.
+I love exploring emerging technologies, building intelligent applications, and turning innovative ideas into practical solutions.
 
-<br/>
-
-**🤖 Exploring** — LLMs, RAG, Agentic AI & MCP
-
-**🧠 Building** — AI-powered applications & intelligent systems
-
-**👁️ Interested in** — Computer Vision & Real-Time Video Analytics
-
-**💻 Improving** — DSA, Backend Development & System Design
-
-**🚀 Goal** — Build impactful, scalable technology
+- 🤖 **Exploring:** LLMs, RAG, Agentic AI & MCP
+- 🧠 **Building:** AI-powered applications & intelligent systems
+- 👁️ **Interests:** Computer Vision & Real-Time Video Analytics
+- 💻 **Learning:** DSA, Backend Development & System Design
+- 🚀 **Goal:** Building impactful real-world solutions
 
 </td>
 </tr>
