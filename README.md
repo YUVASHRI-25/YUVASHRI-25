@@ -22,54 +22,35 @@
 
 ## `01` — WHO AM I?
 
+<div align="center">
+
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="85%" align="center">
 
-### 👩‍💻 Beyond the Code
+### 👩‍💻 Computer Science & Engineering Undergraduate
 
-I'm a Computer Science and Engineering undergraduate passionate about developing intelligent applications and solving real-world problems through technology.
+I'm a passionate CSE undergraduate interested in building intelligent applications and solving real-world problems through technology. My journey revolves around **Artificial Intelligence, Generative AI, Machine Learning, Computer Vision, and Software Engineering**.
 
-My interests span across **Artificial Intelligence, Generative AI, Machine Learning, Computer Vision, and Software Engineering**.
+I enjoy exploring emerging technologies, turning ideas into practical solutions, and continuously improving my technical skills.
 
-I enjoy exploring emerging technologies, experimenting with new ideas, and transforming concepts into practical solutions.
+<br/>
 
-- 🤖 Exploring LLMs, RAG and Agentic AI.
-- 🧠 Building intelligent AI-powered applications.
-- 👁️ Exploring real-time Computer Vision systems.
-- ⚡ Strengthening DSA and problem-solving.
-- 🔬 Learning emerging AI technologies.
+**🤖 Exploring** — LLMs, RAG, Agentic AI & MCP
 
-</td>
-<td width="40%" valign="top">
+**🧠 Building** — AI-powered applications & intelligent systems
 
-### 🎯 Current Focus
+**👁️ Interested in** — Computer Vision & Real-Time Video Analytics
 
-```yaml
-role:
-  - AI/ML Engineer
-  - Software Engineer
+**💻 Improving** — DSA, Backend Development & System Design
 
-exploring:
-  - Generative AI
-  - LLM Applications
-  - RAG Pipelines
-  - MCP & AI Agents
-
-building:
-  - Intelligent AI Systems
-  - Computer Vision
-  - REST APIs
-
-learning:
-  - DSA
-  - Deep Learning
-  - System Design
-```
+**🚀 Goal** — Build impactful, scalable technology
 
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
@@ -243,12 +224,15 @@ learning:
 <a href="mailto:yuvashri195@gmail.com">
 <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+
 <a href="https://github.com/YUVASHRI-25">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/in/yuvashri-m25/">
 <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
 <a href="https://leetcode.com/u/YUVASHRI_01/">
 <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
