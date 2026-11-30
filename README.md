@@ -13,7 +13,6 @@
 <img src="https://img.shields.io/badge/MINDSET-Always%20Building-8A2BE2?style=for-the-badge"/>
 
 </div>
----
 
 ## `01` — WHO AM I?
 
