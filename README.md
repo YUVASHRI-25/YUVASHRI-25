@@ -148,68 +148,7 @@ learning:
 
 ---
 
-## `03` — ENGINEERING INTERESTS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧬 Generative AI
-
-Building intelligent applications using:
-
-- Large Language Models
-- Retrieval-Augmented Generation
-- AI Agent Architectures
-- MCP & Tool Calling
-- Semantic Search
-- Embedding-Based Retrieval
-
-</td>
-<td width="50%" valign="top">
-
-### 👁️ Intelligent Vision Systems
-
-Exploring real-time AI systems using:
-
-- NVIDIA DeepStream
-- PyTorch
-- Object Detection
-- Multi-Object Tracking
-- Person Analytics
-- Video Intelligence
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💻 Software Engineering
-
-- Java & Python Development
-- Data Structures & Algorithms
-- OOP & Problem Solving
-- REST API Development
-- Backend Architecture
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Data & Intelligence
-
-- NumPy & Pandas
-- Data Analysis
-- Data Processing
-- Machine Learning
-- Intelligent Automation
-
-</td>
-</tr>
-</table>
-
----
-
-## `04` — CODING PERFORMANCE
+## `03` — CODING PERFORMANCE
 
 <div align="center">
 
@@ -225,7 +164,7 @@ Exploring real-time AI systems using:
 
 ---
 
-## `05` — GITHUB ANALYTICS
+## `04` — GITHUB ANALYTICS
 
 <div align="center">
 
@@ -244,7 +183,7 @@ Exploring real-time AI systems using:
 
 ---
 
-## `06` — CONTRIBUTION GRAPH
+## `05` — CONTRIBUTION GRAPH
 
 <div align="center">
 
@@ -258,25 +197,33 @@ Exploring real-time AI systems using:
 
 ---
 
-## `07` — ACHIEVEMENTS & RECOGNITION
+## `06` — ACHIEVEMENTS & RECOGNITION
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/🏆_STEAMIFIED_HACKATHON-1st_PLACE-gold?style=for-the-badge"/>
+
 <br/><br/>
+
 <img src="https://img.shields.io/badge/🏆_HACKZEN_'26-1st_PLACE-FFD700?style=for-the-badge"/>
+
 <br/>
+
 <sub>Computer Vision | Creozen Ltd.</sub>
+
 <br/><br/>
+
 <img src="https://img.shields.io/badge/🥉_TSM--TECHNOVA_2026-NATIONAL_3rd_PLACE-CD7F32?style=for-the-badge"/>
+
 <br/>
+
 <sub>National AI Innovation Challenge | ₹20,000 Cash Prize</sub>
 
 </div>
 
 ---
 
-## `08` — CERTIFICATIONS
+## `07` — CERTIFICATIONS
 
 <div align="center">
 
@@ -289,7 +236,7 @@ Exploring real-time AI systems using:
 
 ---
 
-## `09` — LET'S CONNECT
+## `08` — LET'S CONNECT
 
 <div align="center">
 
