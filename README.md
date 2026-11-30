@@ -5,19 +5,14 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4B0082,100:00D4FF&height=220&section=header&text=YUVASHRI%20M&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=AI%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=17&descAlignY=58&descColor=E0F7FF"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4B0082,100:00D4FF&height=180&section=header&text=YUVASHRI%20M&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=AI%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=17&descAlignY=58&descColor=E0F7FF"/>
 
-<br/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=850&lines=Building+Intelligent+Systems+%F0%9F%A7%A0;Generative+AI+%7C+LLMs+%7C+RAG+%7C+AI+Agents;Computer+Vision+%7C+DeepStream+%7C+PyTorch;Turning+Ideas+Into+Real-World+Solutions+%F0%9F%9A%80;Learn.+Build.+Innovate.+Repeat."/>
-
-<br/><br/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=850&height=45&lines=Building+Intelligent+Systems+%F0%9F%A7%A0;Generative+AI+%7C+LLMs+%7C+RAG+%7C+AI+Agents;Computer+Vision+%7C+DeepStream+%7C+PyTorch;Turning+Ideas+Into+Real-World+Solutions+%F0%9F%9A%80;Learn.+Build.+Innovate.+Repeat."/>
 
 <img src="https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-00D4FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MINDSET-Always%20Building-8A2BE2?style=for-the-badge"/>
 
 </div>
-
 ---
 
 ## `01` — WHO AM I?
