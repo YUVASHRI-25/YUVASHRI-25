@@ -1,4 +1,4 @@
-```markdown
+
 <!-- ANIMATED HERO HEADER -->
 <div align="center">
 
