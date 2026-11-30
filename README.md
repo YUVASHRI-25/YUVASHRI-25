@@ -14,13 +14,9 @@
 
 </div>
 
+---
+
 ## `01` — WHO AM I?
-
-<div align="center">
-
-<table>
-<tr>
-<td align="left">
 
 ### 👩‍💻 About Me
 
@@ -28,17 +24,11 @@ I'm a Computer Science and Engineering undergraduate passionate about **Artifici
 
 I love exploring emerging technologies, building intelligent applications, and turning innovative ideas into practical solutions.
 
-- 🤖 **Exploring:** LLMs, RAG, Agentic AI & MCP
-- 🧠 **Building:** AI-powered applications & intelligent systems
-- 👁️ **Interests:** Computer Vision & Real-Time Video Analytics
-- 💻 **Learning:** DSA, Backend Development & System Design
-- 🚀 **Goal:** Building impactful real-world solutions
-
-</td>
-</tr>
-</table>
-
-</div>
+- 🤖 Exploring LLMs, RAG, Agentic AI & MCP
+- 🧠 Building AI-powered applications & intelligent systems
+- 👁️ Interested in Computer Vision & Real-Time Video Analytics
+- 💻 Improving DSA, Backend Development & System Design
+- 🚀 Building impactful real-world solutions
 
 ---
 
@@ -93,8 +83,6 @@ I love exploring emerging technologies, building intelligent applications, and t
 
 </div>
 
-**Areas:** Real-Time Video Analytics • Object Detection • Multi-Object Tracking • Person Analytics • Image Processing
-
 ### 🌐 Backend, Database & Cloud
 
 <div align="center">
@@ -103,8 +91,6 @@ I love exploring emerging technologies, building intelligent applications, and t
 
 </div>
 
-**Technologies:** FastAPI • REST APIs • MongoDB • PostgreSQL • AWS • Data Pipelines
-
 ### 🔧 Developer Tools
 
 <div align="center">
@@ -112,8 +98,6 @@ I love exploring emerging technologies, building intelligent applications, and t
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,figma&theme=dark"/>
 
 </div>
-
-**Also exploring:** Cursor • Google Colab • Codex • Claude Code
 
 ---
 
@@ -139,12 +123,12 @@ I love exploring emerging technologies, building intelligent applications, and t
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YUVASHRI-25&theme=tokyonight"/>
 
-<br/><br/>
+<br/>
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YUVASHRI-25&theme=tokyonight"/>
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YUVASHRI-25&theme=tokyonight&utcOffset=5.5"/>
 
-<br/><br/>
+<br/>
 
 <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=YUVASHRI-25&theme=tokyonight&hide_border=true"/>
 
