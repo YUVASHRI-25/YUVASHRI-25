@@ -1,176 +1,319 @@
 
+ <!-- ═══════════════════════════════════════════════════════════ -->
+<!--                    ANIMATED HERO HEADER                    -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=160&section=header&text=YUVASHRI%20M&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%7C%20ML%20%7C%20COMPUTER%20VISION&descAlignY=58&descSize=17"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4B0082,100:00D4FF&height=220&section=header&text=YUVASHRI%20M&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=AI%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=17&descAlignY=58&descColor=E0F7FF"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&height=30&lines=Building+Intelligent+Systems;Exploring+Generative+AI+%26+AI+Agents;Computer+Vision+%7C+Deep+Learning;Turning+Ideas+Into+Impact"/>
+<br/>
 
-<p>
-<img src="https://img.shields.io/badge/AI%20Enthusiast-00F7FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/Problem%20Solver-7B61FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/Always%20Learning-FF69B4?style=flat-square"/>
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=850&lines=Building+Intelligent+Systems+%F0%9F%A7%A0;Generative+AI+%7C+LLMs+%7C+RAG+%7C+AI+Agents;Computer+Vision+%7C+DeepStream+%7C+PyTorch;Turning+Ideas+Into+Real-World+Solutions+%F0%9F%9A%80;Learn.+Build.+Innovate.+Repeat."/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-00D4FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MINDSET-Always%20Building-8A2BE2?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 01 — WHO AM I?
+## `01` — WHO AM I?
 
-🎓 Student | AI & ML Enthusiast | Developer
+<table>
+<tr>
+<td width="60%" valign="top">
 
-- 🤖 Exploring Artificial Intelligence, Machine Learning & Generative AI
-- 👁️ Interested in Computer Vision, Deep Learning & intelligent automation
-- 🧠 Building practical projects using AI, LLMs and modern technologies
-- 🏆 Hackathon enthusiast | Problem solver | Continuous learner
+### 👩‍💻 Beyond the Code
+
+I'm a Computer Science and Engineering undergraduate passionate about developing intelligent applications and solving real-world problems through technology.
+
+My interests span across **Artificial Intelligence, Generative AI, Machine Learning, Computer Vision, and Software Engineering**.
+
+I enjoy exploring emerging technologies, experimenting with new ideas, and transforming concepts into practical solutions.
+
+- 🤖 Exploring LLMs, RAG and Agentic AI.
+- 🧠 Building intelligent AI-powered applications.
+- 👁️ Exploring real-time Computer Vision systems.
+- ⚡ Strengthening DSA and problem-solving.
+- 🔬 Learning emerging AI technologies.
+
+</td>
+<td width="40%" valign="top">
+
+### 🎯 Current Focus
+
+```yaml
+role:
+  - AI/ML Engineer
+  - Software Engineer
+
+exploring:
+  - Generative AI
+  - LLM Applications
+  - RAG Pipelines
+  - MCP & AI Agents
+
+building:
+  - Intelligent AI Systems
+  - Computer Vision
+  - REST APIs
+
+learning:
+  - DSA
+  - Deep Learning
+  - System Design
+```
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 02 — TECHNOLOGY ECOSYSTEM
+## `02` — TECHNOLOGY ECOSYSTEM
+
+### ⚡ Programming Languages
 
 <div align="center">
 
-### 💻 Languages
 <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,mysql&theme=dark"/>
 
-### 🧠 Generative AI
-<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-00A67D?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_Agents-FF6F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MCP-6E44FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Embeddings-0088CC?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Vector_Search-00BCD4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-FF4081?style=for-the-badge"/>
+</div>
 
-### 🔬 Machine Learning & Deep Learning
+### 🤖 Generative AI & Agentic AI
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20Agents-00A67E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP-20232A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Embeddings-5C6BC0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Vector%20Search-00897B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt%20Engineering-8E44AD?style=for-the-badge"/>
+
+</div>
+
+### 🧠 Machine Learning & Deep Learning
+
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/CNN-8E44AD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge"/>
 
-### 👁️ Computer Vision
-<img src="https://img.shields.io/badge/NVIDIA_DeepStream-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/PaddleOCR-0062FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DINO-FF6F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SAM-00A67D?style=for-the-badge"/>
+<br/><br/>
 
-### ⚙️ Backend & Cloud
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/CNN-Deep%20Learning-blueviolet?style=flat-square"/>
+<img src="https://img.shields.io/badge/Transformers-NLP-yellow?style=flat-square"/>
+
+</div>
+
+### 👁️ Computer Vision & Video AI
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/NVIDIA-DeepStream-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/PaddleOCR-OCR-0066CC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DINO-Vision%20Models-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SAM-Segment%20Anything-00A6A6?style=for-the-badge"/>
+
+</div>
+
+**Areas:** Real-Time Video Analytics • Object Detection • Multi-Object Tracking • Person Analytics • Image Processing
+
+### 🌐 Backend, Database & Cloud
+
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,mongodb,mysql,postgres,aws,docker&theme=dark"/>
 
-### 🛠️ Tools
+</div>
+
+**Technologies:** FastAPI • REST APIs • MongoDB • PostgreSQL • AWS • Data Pipelines
+
+### 🔧 Developer Tools
+
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,figma&theme=dark"/>
 
 </div>
 
+**Also exploring:** Cursor • Google Colab • Codex • Claude Code
+
 ---
 
-## 03 — CODING PERFORMANCE
+## `03` — ENGINEERING INTERESTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧬 Generative AI
+
+Building intelligent applications using:
+
+- Large Language Models
+- Retrieval-Augmented Generation
+- AI Agent Architectures
+- MCP & Tool Calling
+- Semantic Search
+- Embedding-Based Retrieval
+
+</td>
+<td width="50%" valign="top">
+
+### 👁️ Intelligent Vision Systems
+
+Exploring real-time AI systems using:
+
+- NVIDIA DeepStream
+- PyTorch
+- Object Detection
+- Multi-Object Tracking
+- Person Analytics
+- Video Intelligence
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💻 Software Engineering
+
+- Java & Python Development
+- Data Structures & Algorithms
+- OOP & Problem Solving
+- REST API Development
+- Backend Architecture
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Data & Intelligence
+
+- NumPy & Pandas
+- Data Analysis
+- Data Processing
+- Machine Learning
+- Intelligent Automation
+
+</td>
+</tr>
+</table>
+
+---
+
+## `04` — CODING PERFORMANCE
 
 <div align="center">
 
-<a href="https://leetcode.com/YUVASHRI_01/">
-<img src="https://leetcard.jacoblin.cool/YUVASHRI_01?theme=dark&font=Nunito&ext=heatmap" width="500"/>
+### 🧩 LeetCode
+
+<a href="https://leetcode.com/u/YUVASHRI_01/">
+<img width="65%" src="https://leetcard.jacoblin.cool/YUVASHRI_01?theme=dark&font=Nunito&ext=heatmap"/>
 </a>
+
+**Consistency • Problem Solving • DSA**
+
+</div>
+
+---
+
+## `05` — GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YUVASHRI-25&theme=tokyonight"/>
+
+<br/><br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YUVASHRI-25&theme=tokyonight"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YUVASHRI-25&theme=tokyonight&utcOffset=5.5"/>
+
+<br/><br/>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=YUVASHRI-25&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## `06` — CONTRIBUTION GRAPH
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YUVASHRI-25&bg_color=0d1117&color=00d4ff&line=8a2be2&point=ffffff&area=true&hide_border=true&custom_title=MY%20CODING%20JOURNEY"/>
 
 <br/>
 
-<a href="https://leetcode.com/YUVASHRI_01/">
-<img src="https://leetcode-badge-showcase.vercel.app/api?username=YUVASHRI_01&animated=true&theme=tokyonight" width="500"/>
-</a>
+<img width="100%" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
 
 </div>
 
 ---
 
-## 04 — GITHUB ANALYTICS
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YUVASHRI-25&theme=tokyonight" width="95%"/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=YUVASHRI-25&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YUVASHRI-25&layout=compact&theme=tokyonight&hide_border=true" width="49%"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=YUVASHRI-25&theme=tokyonight&hide_border=true" width="49%"/>
-
-</div>
-
----
-
-## 05 — CONTRIBUTION GRAPH
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YUVASHRI-25&theme=tokyo-night&hide_border=true&area=true" width="98%"/>
-
-<img src="https://raw.githubusercontent.com/YUVASHRI-25/YUVASHRI-25/output/github-contribution-grid-snake-dark.svg" width="98%"/>
-
-</div>
-
----
-
-## 06 — ACHIEVEMENTS & RECOGNITION
+## `07` — ACHIEVEMENTS & RECOGNITION
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/🏆_STEAMIFIED_HACKATHON-1st_PLACE-gold?style=for-the-badge"/>
-
-**🥇 1st Place — Organized by Steamified**
-
+<br/><br/>
+<img src="https://img.shields.io/badge/🏆_HACKZEN_'26-1st_PLACE-FFD700?style=for-the-badge"/>
 <br/>
-
-<img src="https://img.shields.io/badge/🏆_HACKZEN_'26-1st_PLACE-gold?style=for-the-badge"/>
-
-**🥇 1st Place | Computer Vision | Creozen Ltd.**
-
+<sub>Computer Vision | Creozen Ltd.</sub>
+<br/><br/>
+<img src="https://img.shields.io/badge/🥉_TSM--TECHNOVA_2026-NATIONAL_3rd_PLACE-CD7F32?style=for-the-badge"/>
 <br/>
-
-<img src="https://img.shields.io/badge/🏆_TSM--TECHNOVA_2026-3rd_PLACE-brightgreen?style=for-the-badge"/>
-
-**🥉 3rd Place — National AI Innovation Challenge**  
-💰 ₹20,000 Cash Prize
+<sub>National AI Innovation Challenge | ₹20,000 Cash Prize</sub>
 
 </div>
 
 ---
 
-## 07 — CERTIFICATIONS
+## `08` — CERTIFICATIONS
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/NPTEL-Cloud_Computing-blue?style=for-the-badge&logo=nptel"/>
-<img src="https://img.shields.io/badge/NPTEL-Internet_of_Things-orange?style=for-the-badge&logo=nptel"/>
+| Organization | Certification |
+|:---:|:---|
+| 🔵 NPTEL | Cloud Computing |
+| 🔵 NPTEL | Internet of Things |
 
 </div>
 
 ---
 
-## 08 — LET'S CONNECT
+## `09` — LET'S CONNECT
 
 <div align="center">
 
 <a href="mailto:yuvashri195@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
 <a href="https://github.com/YUVASHRI-25">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://www.linkedin.com/in/yuvashri-m25/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://leetcode.com/u/YUVASHRI_01/">
+<img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
-<a href="https://leetcode.com/YUVASHRI_01/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+<br/><br/>
+
+### ✨ "Don't just learn technology. Build something meaningful with it."
+
+**Learning → Experimenting → Building → Innovating**
 
 <br/>
 
-### 💭 *"Building intelligence. Creating impact. Learning endlessly."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:4B0082,100:090979&height=120&section=footer"/>
 
 </div>
