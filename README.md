@@ -7,10 +7,6 @@
 
 <!-- ═══════════════ ANIMATED PROFESSIONAL IDENTITY ═══════════════ -->
 
-<h2 align="center">
-  AI & ML Engineer | Intelligent Systems Builder
-</h2>
-
 <h3 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=850&lines=Generative+AI+%7C+LLMs+%7C+RAG+%7C+AI+Agents;Agentic+AI+%7C+MCP+%7C+LangChain;Computer+Vision+%7C+NVIDIA+DeepStream;Real-Time+Video+Analytics+%7C+Deep+Learning;Engineering+Intelligence+Into+Real-World+Solutions" alt="Typing Animation"/>
 </h3>
