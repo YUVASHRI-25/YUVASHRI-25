@@ -13,7 +13,6 @@
 
 <p align="center">
   <a href="https://github.com/YUVASHRI-25">
-    <img src="https://komarev.com/ghpvc/?username=YUVASHRI-25&label=Profile%20Views&color=8A2BE2&style=flat" />
   </a>
   <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-00D4FF?style=flat"/>
   <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-8A2BE2?style=flat"/>
