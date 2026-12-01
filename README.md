@@ -76,11 +76,6 @@
 
 </div>
 
-<p align="center">
-  <i>Building intelligent systems through code, creativity and continuous learning.</i>
-</p>
-
-
 ## 🏆 ACHIEVEMENTS & RECOGNITION
 
 <div align="center">
