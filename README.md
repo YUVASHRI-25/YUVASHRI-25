@@ -179,10 +179,9 @@ An AI-powered clinical decision-support system using LLaMA.
   </a>
   &nbsp;&nbsp;
   <a href="https://leetcode.com/u/YUVASHRI_01/">
-    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/leetcode.svg" width="42" alt="LeetCode"/>
-  </a>
+  <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="42" height="42" alt="LeetCode"/>
+</a>
 </p>
-
 <p align="center">
   <i>"Dream in ideas. Build with intelligence. Create with purpose."</i>
 </p>
