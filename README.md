@@ -83,42 +83,6 @@
   <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge"/>
 </p>
-
----
-
-## 🚀 Featured Projects
-
-### 1. AI-Powered Resume Analyzer
-An intelligent ATS platform using NLP and Machine Learning.
-
-**Key Features**
-- Resume parsing and ATS scoring
-- Automated skill extraction
-- Job-role matching
-- Certificate validation
-- Coding profile evaluation
-- Candidate recommendations
-
-**Tech:** NLP, Machine Learning, Python, AI
-
-🔗 [View Repository](https://github.com/YUVASHRI-25/RESU_AI)
-
-### 2. AI-Driven Clinical Decision Support Platform
-An AI-powered clinical decision-support system using LLaMA.
-
-**Key Features**
-- Medical report and prescription analysis
-- Risk detection
-- Medication safety checks
-- Medical trend analysis
-- Multilingual patient summaries
-
-**Tech:** LLaMA, Generative AI, NLP, Python
-
-🔗 [View Repository](https://github.com/YUVASHRI-25/AI-MEDICAL-PLATFORM)
-
-
-
 ## 🏆 ACHIEVEMENTS & RECOGNITION
 
 <div align="center">
