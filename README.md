@@ -141,7 +141,6 @@ An AI-powered clinical decision-support system using LLaMA.
   <img src="https://streak-stats.demolab.com?user=YUVASHRI-25&theme=tokyonight&hide_border=true" width="65%"/>
 </p>
 
----
 ## 💻 LeetCode Profile
 <p align="center">
   <a href="https://leetcode.com/u/YUVASHRI_01/">
@@ -152,7 +151,6 @@ An AI-powered clinical decision-support system using LLaMA.
 <p align="center">
   <img src="https://leetcode-badge-showcase.vercel.app/api?username=YUVASHRI_01&filter=annual&theme=dark&limit=6" width="75%" alt="LeetCode Annual Badges"/>
 </p>
----
 
 ## 🌐 Connect With Me
 <p align="center">
