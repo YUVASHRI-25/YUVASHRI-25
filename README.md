@@ -34,55 +34,52 @@
 
 ## 🛠️ Technical Skills
 
+<div align="center">
+
 ### 💻 Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=c,python,java,mysql"/>
-</p>
+<img src="https://skillicons.dev/icons?i=c,python,java,mysql" />
 
 ### 🤖 Generative AI & Agentic AI
-<p>
-  <img src="https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/AI%20Agents-00BCD4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MCP-5B5BD6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-FF6F61?style=for-the-badge"/>
-</p>
+<img src="https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Agents-00BCD4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP-5B5BD6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-FF6F61?style=for-the-badge"/>
 
 ### 🧠 Machine Learning & Deep Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn"/>
-  <img src="https://img.shields.io/badge/CNNs-FF6F00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-</p>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn"/>
+<img src="https://img.shields.io/badge/CNNs-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
 
 ### 👁️ Computer Vision
-<p>
-  <img src="https://skillicons.dev/icons?i=opencv"/>
-  <img src="https://img.shields.io/badge/NVIDIA%20DeepStream-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GStreamer-FF6600?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/PaddleOCR-0062B0?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/DINO-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SAM-00A896?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/InsightFace-4285F4?style=for-the-badge"/>
-</p>
+<img src="https://skillicons.dev/icons?i=opencv"/>
+<img src="https://img.shields.io/badge/NVIDIA_DeepStream-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/GStreamer-FF6600?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PaddleOCR-0062B0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DINO-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SAM-00A896?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/InsightFace-4285F4?style=for-the-badge"/>
 
 ### 📊 Data Processing & Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,aws"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge"/>
-</p>
+<img src="https://skillicons.dev/icons?i=fastapi,aws"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge"/>
 
 ### ⚙️ Developer Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
+<img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge"/>
+
+</div>
+
+<p align="center">
+  <i>Building intelligent systems through code, creativity and continuous learning.</i>
 </p>
+
 
 ## 🏆 ACHIEVEMENTS & RECOGNITION
 
