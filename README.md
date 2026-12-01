@@ -142,16 +142,21 @@ An AI-powered clinical decision-support system using LLaMA.
 </p>
 
 
+
 ## 💻 LeetCode Profile
-<p align="center">
-  <a href="https://leetcode.com/u/YUVASHRI_01/">
-    <img src="https://leetcard.jacoblin.cool/YUVASHRI_01?theme=dark&font=Fira%20Code&ext=heatmap" width="38%"/>
-  </a>
-</p>
-<h3 align="center">🏅 LeetCode Achievements</h3>
-<p align="center">
-  <img src="https://leetcode-badge-showcase.vercel.app/api?username=YUVASHRI_01&filter=annual&theme=dark&limit=6" width="75%" alt="LeetCode Annual Badges"/>
-</p>
+<table>
+<tr>
+<td width="72%" align="center">
+<a href="https://leetcode.com/u/YUVASHRI_01/">
+<img src="https://leetcard.jacoblin.cool/YUVASHRI_01?theme=dark&font=Fira%20Code&ext=contest" width="100%"/>
+</a>
+</td>
+<td width="28%" align="center">
+<img src="https://leetcode-badge-showcase.vercel.app/api?username=YUVASHRI_01&theme=dark&limit=6" width="100%" alt="LeetCode Achievement Badges"/>
+</td>
+</tr>
+</table>
+
 
 
 ## 🌐 Connect With Me
