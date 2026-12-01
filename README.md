@@ -132,13 +132,16 @@ An AI-powered clinical decision-support system using LLaMA.
 
 ---
 
-
 ## 📈 GitHub Statistics
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YUVASHRI-25&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats"/>
-  <img src="https://streak-stats.demolab.com?user=YUVASHRI-25&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak"/>
-</p>
 
+<div align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YUVASHRI-25&theme=tokyonight" alt="GitHub Profile Details"/>
+  <br/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YUVASHRI-25&theme=tokyonight" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YUVASHRI-25&theme=tokyonight&utcOffset=5.5" alt="Productive Time"/>
+  <br/>
+  <img width="75%" src="https://streak-stats.demolab.com/?user=YUVASHRI-25&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</div>
 
 
 ## 💻 LeetCode Profile
