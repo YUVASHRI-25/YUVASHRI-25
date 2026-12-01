@@ -135,13 +135,14 @@ An AI-powered clinical decision-support system using LLaMA.
 ## 📈 GitHub Statistics
 
 <div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YUVASHRI-25&theme=tokyonight" alt="GitHub Profile Details"/>
+  <img width="75%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YUVASHRI-25&theme=tokyonight" alt="GitHub Profile Details"/>
   <br/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YUVASHRI-25&theme=tokyonight" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YUVASHRI-25&theme=tokyonight&utcOffset=5.5" alt="Productive Time"/>
+  <img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YUVASHRI-25&theme=tokyonight" alt="GitHub Stats"/>
+  <img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YUVASHRI-25&theme=tokyonight&utcOffset=5.5" alt="Productive Time"/>
   <br/>
-  <img width="75%" src="https://streak-stats.demolab.com/?user=YUVASHRI-25&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img width="65%" src="https://streak-stats.demolab.com/?user=YUVASHRI-25&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </div>
+
 
 
 ## 💻 LeetCode Profile
