@@ -15,20 +15,17 @@
 ---
 
 ## 👩‍💻 About Me
-🤖 **AI & ML Engineer** passionate about developing intelligent, scalable, and production-oriented AI systems.
 
-💡 Experienced in building Generative AI applications, LLM-powered agents, Retrieval-Augmented Generation (RAG) pipelines, and Computer Vision solutions.
+I'm **Yuvashri**, an aspiring **AI & ML Engineer** passionate about building intelligent systems that solve real-world problems.
 
-🚀 Interested in real-time video analytics, multi-object tracking, facial recognition, and GPU-accelerated AI applications.
+My interests and experience span **Generative AI, Agentic AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Computer Vision**. I enjoy transforming AI concepts into practical applications through experimentation, engineering, and continuous learning.
 
-🧠 Designed modular LLM-powered AI agents using MCP, tool calling, structured JSON outputs, and REST APIs.
-
-🔬 Passionate about combining Machine Learning, Deep Learning, NLP, and Agentic AI to solve real-world problems.
-
-- 🔭 Focus: Generative AI, Agentic AI & Computer Vision
-- 🌱 Exploring: Advanced AI architectures and scalable AI systems
-- 💬 Ask me about: Python, LLMs, RAG, MCP, AI Agents & DeepStream
-- 🎯 Goal: Building impactful AI-powered applications
+- 🤖 **AI Engineering:** Building LLM-powered applications, modular AI agents, and RAG pipelines.
+- 👁️ **Computer Vision:** Exploring real-time video analytics, multi-object tracking, face recognition, and GPU-accelerated inference.
+- ⚙️ **AI Integration:** Working with MCP, tool calling, structured outputs, and REST APIs to develop intelligent workflows.
+- 💻 **Core Skills:** Python, Java, C, SQL, Data Structures & Algorithms, and Machine Learning.
+- 🌱 **Currently Exploring:** Advanced AI architectures, scalable AI systems, and emerging Generative AI technologies.
+- 🎯 **My Vision:** Turning innovative ideas into impactful, reliable, and intelligent AI solutions.
 
 ---
 
