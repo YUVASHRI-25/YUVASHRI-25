@@ -155,9 +155,6 @@ An AI-powered clinical decision-support system using LLaMA.
 
 ## 📜 Certifications
 
-- NVIDIA – Deploying RAG Pipelines for Production at Scale
-- NVIDIA – Building Real-Time Video AI Applications
-- NVIDIA – Getting Started with Deep Learning
 - NPTEL – Cloud Computing
 - NPTEL – Internet of Things
 
