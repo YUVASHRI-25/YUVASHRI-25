@@ -1,16 +1,30 @@
 
-<!-- ANIMATED HEADER -->
+<!-- ═══════════════ ANIMATED HERO HEADER ═══════════════ -->
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A0DAD,50:8A2BE2,100:00D4FF&height=220&section=header&text=Hi%20I'm%20Yuvashri%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&fontAlignY=35&animation=twinkling" width="100%"/>
 </p>
-<!-- TYPING ANIMATION -->
+
+<!-- ═══════════════ ANIMATED PROFESSIONAL IDENTITY ═══════════════ -->
+
+<h2 align="center">
+  AI & ML Engineer | Intelligent Systems Builder
+</h2>
+
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=1000&color=00D4FF&center=true&vCenter=true&width=850&lines=AI+%26+ML+Engineer;Generative+AI+%7C+LLMs+%7C+RAG+%7C+AI+Agents;Computer+Vision+%7C+NVIDIA+DeepStream;MCP+%7C+LangChain+%7C+Agentic+AI;Building+Intelligent+Real-World+Solutions" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=850&lines=Generative+AI+%7C+LLMs+%7C+RAG+%7C+AI+Agents;Agentic+AI+%7C+MCP+%7C+LangChain;Computer+Vision+%7C+NVIDIA+DeepStream;Real-Time+Video+Analytics+%7C+Deep+Learning;Engineering+Intelligence+Into+Real-World+Solutions" alt="Typing Animation"/>
 </h3>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-00D4FF?style=flat"/>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-8A2BE2?style=flat"/>
+  <img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL%20INTELLIGENCE-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SPECIALIZATION-GENERATIVE%20AI-00BCD4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20OPPORTUNITIES-6A0DAD?style=for-the-badge"/>
 </p>
+
+<p align="center">
+  <i>"Turning complex ideas into intelligent solutions."</i>
+</p>
+
 
 ---
 
