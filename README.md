@@ -117,20 +117,38 @@ An AI-powered clinical decision-support system using LLaMA.
 
 🔗 [View Repository](https://github.com/YUVASHRI-25/AI-MEDICAL-PLATFORM)
 
+
+## 🏆 Achievements & Recognition
+
+<p align="center">
+  <img src="https://img.shields.io/badge/🥇_1st_PLACE-STEAMIFIED_Hackathon-FFD700?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🥇_1st_PLACE-HackZen_'26-FFD700?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🥉_3rd_PLACE-TSM--TECHNOVA_2026-CD7F32?style=for-the-badge"/>
+</p>
+
+| 🏅 Achievement | 🎯 Category / Organizer |
+|---|---|
+| **1st Place** – STEAMIFIED Hackathon | Steamified |
+| **1st Place** – HackZen '26 | Computer Vision · Creozen Ltd |
+| **3rd Place** – TSM-TECHNOVA 2026 | AI Innovation Challenge · TSM |
+
 ---
 
-## 🏆 Achievements
-- 🥇 **1st Place** – STEAMIFIED Hackathon by Steamified
-- 🥇 **1st Place** – HackZen '26 (Computer Vision), Creozen Ltd
-- 🥉 **3rd Place** – TSM-TECHNOVA 2026 (AI Innovation Challenge), TSM
+## 📜 Certifications & Learning
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/NVIDIA-Deep_Learning_&_AI-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NPTEL-Cloud_Computing-1E90FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/NPTEL-Internet_of_Things-8A2BE2?style=for-the-badge"/>
+</p>
 
-## 📜 Certifications
-- NPTEL – Cloud Computing
-- NPTEL – Internet of Things
+<p align="center">
+  <b>Continuous Learning • Practical Skills • Innovation</b>
+</p>
 
----
+- **NPTEL** – Cloud Computing
+- **NPTEL** – Internet of Things
+
 
 ## 📈 GitHub Statistics
 
