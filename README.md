@@ -117,37 +117,40 @@ An AI-powered clinical decision-support system using LLaMA.
 
 🔗 [View Repository](https://github.com/YUVASHRI-25/AI-MEDICAL-PLATFORM)
 
+## 07 — 🏆 ACHIEVEMENTS & RECOGNITION
 
-## 🏆 Achievements
+<div align="center">
 
-<p align="center">
-  <b>🥇 STEAMIFIED Hackathon</b><br/>
-  1st Place
-</p>
+<img src="https://img.shields.io/badge/STEAMIFIED_HACKATHON-🥇_1st_PLACE-FFD700?style=for-the-badge&labelColor=24292e"/>
+<br/>
+<sub>Organized by Steamified</sub>
 
-<p align="center">
-  <b>🥇 HackZen '26 · Creozen Ltd</b><br/>
-  1st Place · Computer Vision
-</p>
+<br/><br/>
 
-<p align="center">
-  <b>🥉 TSM-TECHNOVA 2026</b><br/>
-  3rd Place · AI Innovation Challenge
-</p>
+<img src="https://img.shields.io/badge/HACKZEN_'26-🥇_1st_PLACE-FFD700?style=for-the-badge&labelColor=24292e"/>
+<br/>
+<sub>Computer Vision · Creozen Ltd.</sub>
 
+<br/><br/>
 
-## 📜 Certifications
+<img src="https://img.shields.io/badge/TSM--TECHNOVA_2026-🥉_3rd_PLACE-CD7F32?style=for-the-badge&labelColor=24292e"/>
+<br/>
+<sub>AI Innovation Challenge · TSM</sub>
 
-<p align="center">
-  <b>☁️ Cloud Computing</b><br/>
-  NPTEL
-</p>
+</div>
 
-<p align="center">
-  <b>🌐 Internet of Things</b><br/>
-  NPTEL
-</p>
+---
 
+## 08 — 📜 CERTIFICATIONS
+
+<div align="center">
+
+| Organization | Certification |
+|:---:|:---|
+| 🔵 **NPTEL** | Cloud Computing |
+| 🔵 **NPTEL** | Internet of Things |
+
+</div>
 
 
 ## 📈 GitHub Statistics
