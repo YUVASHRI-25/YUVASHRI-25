@@ -170,8 +170,8 @@ An AI-powered clinical decision-support system using LLaMA.
     <img src="https://skillicons.dev/icons?i=linkedin" width="42"/>
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:yuvashri195@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="42"/>
+  <a href="mailto:yuvashri195@gmail.com" title="Send me an email">
+  <img src="https://skillicons.dev/icons?i=gmail" width="42" height="42" alt="Gmail"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/YUVASHRI-25">
