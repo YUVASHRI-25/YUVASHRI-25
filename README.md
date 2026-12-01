@@ -162,23 +162,37 @@ An AI-powered clinical decision-support system using LLaMA.
 </table>
 
 
+
 ## 🌐 Connect With Me
+
+<p align="center">
+  <i>💡 Have an exciting AI idea or project? Let's connect and build something intelligent together!</i>
+</p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/yuvashri-m25/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/YUVASHRI-25">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:yuvashri195@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/YUVASHRI-25">
+    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://leetcode.com/u/YUVASHRI_01/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+    <img src="https://img.shields.io/badge/LeetCode-Explore_My_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
 </p>
 
-<h3 align="center">✨ Turning Ideas into Intelligent Solutions with AI ✨</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/🤖-AI%20%26%20ML-8A2BE2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/✨-Generative%20AI-00BCD4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/🚀-Open%20to%20Collaboration-6A5ACD?style=flat-square"/>
+</p>
+
+<h3 align="center">✨ Let's Turn Ideas into Intelligent Solutions ✨</h3>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:8A2BE2,100:6A0DAD&height=120&section=footer"/>
 </p>
+
