@@ -1,19 +1,13 @@
 
-<!-- ═══════════════ ANIMATED HEADER ═══════════════ -->
-
+<!-- ANIMATED HEADER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A0DAD,50:8A2BE2,100:00D4FF&height=220&section=header&text=Hi%20I'm%20Yuvashri%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&fontAlignY=35&animation=twinkling" width="100%"/>
 </p>
-
-<!-- ═══════════════ TYPING ANIMATION ═══════════════ -->
-
+<!-- TYPING ANIMATION -->
 <h3 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=1000&color=00D4FF&center=true&vCenter=true&width=850&lines=AI+%26+ML+Engineer;Generative+AI+%7C+LLMs+%7C+RAG+%7C+AI+Agents;Computer+Vision+%7C+NVIDIA+DeepStream;MCP+%7C+LangChain+%7C+Agentic+AI;Building+Intelligent+Real-World+Solutions" alt="Typing SVG"/>
 </h3>
-
 <p align="center">
-  <a href="https://github.com/YUVASHRI-25">
-  </a>
   <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-00D4FF?style=flat"/>
   <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-8A2BE2?style=flat"/>
 </p>
@@ -21,7 +15,6 @@
 ---
 
 ## 👩‍💻 About Me
-
 🤖 **AI & ML Engineer** passionate about developing intelligent, scalable, and production-oriented AI systems.
 
 💡 Experienced in building Generative AI applications, LLM-powered agents, Retrieval-Augmented Generation (RAG) pipelines, and Computer Vision solutions.
@@ -42,13 +35,11 @@
 ## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
-
 <p>
   <img src="https://skillicons.dev/icons?i=c,python,java,mysql"/>
 </p>
 
 ### 🤖 Generative AI & Agentic AI
-
 <p>
   <img src="https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge"/>
@@ -59,7 +50,6 @@
 </p>
 
 ### 🧠 Machine Learning & Deep Learning
-
 <p>
   <img src="https://skillicons.dev/icons?i=pytorch,sklearn"/>
   <img src="https://img.shields.io/badge/CNNs-FF6F00?style=for-the-badge"/>
@@ -67,7 +57,6 @@
 </p>
 
 ### 👁️ Computer Vision
-
 <p>
   <img src="https://skillicons.dev/icons?i=opencv"/>
   <img src="https://img.shields.io/badge/NVIDIA%20DeepStream-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
@@ -79,7 +68,6 @@
 </p>
 
 ### 📊 Data Processing & Backend
-
 <p>
   <img src="https://skillicons.dev/icons?i=fastapi,aws"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
@@ -88,7 +76,6 @@
 </p>
 
 ### ⚙️ Developer Tools
-
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
   <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge"/>
@@ -102,33 +89,29 @@
 ## 🚀 Featured Projects
 
 ### 1. AI-Powered Resume Analyzer
-
 An intelligent ATS platform using NLP and Machine Learning.
 
 **Key Features**
-- Resume parsing and ATS scoring.
-- Automated skill extraction.
-- Job-role matching.
-- Certificate validation.
-- Coding profile evaluation.
-- Candidate recommendations.
+- Resume parsing and ATS scoring
+- Automated skill extraction
+- Job-role matching
+- Certificate validation
+- Coding profile evaluation
+- Candidate recommendations
 
 **Tech:** NLP, Machine Learning, Python, AI
 
 🔗 [View Repository](https://github.com/YUVASHRI-25/RESU_AI)
 
----
-
 ### 2. AI-Driven Clinical Decision Support Platform
-
 An AI-powered clinical decision-support system using LLaMA.
 
 **Key Features**
-- Medical report and prescription analysis.
-- Risk detection.
-- Medication safety checks.
-- Medical trend analysis.
-- Multilingual patient summaries.
+- Medical report and prescription analysis
+- Risk detection
+- Medication safety checks
+- Medical trend analysis
+- Multilingual patient summaries
 
 **Tech:** LLaMA, Generative AI, NLP, Python
 
@@ -137,35 +120,23 @@ An AI-powered clinical decision-support system using LLaMA.
 ---
 
 ## 🏆 Achievements
-
-<p>
-  🥇 <b>1st Place</b> – STEAMIFIED Hackathon by Steamified
-</p>
-
-<p>
-  🥇 <b>1st Place</b> – HackZen '26 (Computer Vision), Creozen Ltd
-</p>
-
-<p>
-  🥉 <b>3rd Place</b> – TSM-TECHNOVA 2026 (AI Innovation Challenge), TSM
-</p>
+- 🥇 **1st Place** – STEAMIFIED Hackathon by Steamified
+- 🥇 **1st Place** – HackZen '26 (Computer Vision), Creozen Ltd
+- 🥉 **3rd Place** – TSM-TECHNOVA 2026 (AI Innovation Challenge), TSM
 
 ---
 
 ## 📜 Certifications
-
 - NPTEL – Cloud Computing
 - NPTEL – Internet of Things
 
 ---
 
 ## 📈 GitHub Statistics
-
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=YUVASHRI-25&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YUVASHRI-25&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=YUVASHRI-25&theme=tokyonight&hide_border=true" width="65%"/>
 </p>
@@ -173,7 +144,6 @@ An AI-powered clinical decision-support system using LLaMA.
 ---
 
 ## 💻 LeetCode Profile
-
 <p align="center">
   <a href="https://leetcode.com/u/YUVASHRI_01/">
     <img src="https://leetcard.jacoblin.cool/YUVASHRI_01?theme=dark&font=Fira%20Code&ext=heatmap" width="65%"/>
@@ -183,7 +153,6 @@ An AI-powered clinical decision-support system using LLaMA.
 ---
 
 ## 🌐 Connect With Me
-
 <p align="center">
   <a href="https://www.linkedin.com/in/yuvashri-m25/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -199,12 +168,7 @@ An AI-powered clinical decision-support system using LLaMA.
   </a>
 </p>
 
----
-
-<h3 align="center">
-  ✨ Turning Ideas into Intelligent Solutions with AI ✨
-</h3>
-
+<h3 align="center">✨ Turning Ideas into Intelligent Solutions with AI ✨</h3>
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:8A2BE2,100:6A0DAD&height=120&section=footer"/>
 </p>
