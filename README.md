@@ -118,6 +118,7 @@ An AI-powered clinical decision-support system using LLaMA.
 🔗 [View Repository](https://github.com/YUVASHRI-25/AI-MEDICAL-PLATFORM)
 
 
+
 ## 🏆 ACHIEVEMENTS & RECOGNITION
 
 <div align="center">
@@ -125,15 +126,11 @@ An AI-powered clinical decision-support system using LLaMA.
 <img src="https://img.shields.io/badge/STEAMIFIED_HACKATHON-🥇_1ST_PLACE-FFD700?style=for-the-badge&labelColor=24292e"/>
 <br/>
 <sub>Organized by Steamified</sub>
-
 <br/><br/>
-
 <img src="https://img.shields.io/badge/HACKZEN_'26-🥇_1ST_PLACE-FFD700?style=for-the-badge&labelColor=24292e"/>
 <br/>
 <sub>Computer Vision · Creozen Ltd.</sub>
-
 <br/><br/>
-
 <img src="https://img.shields.io/badge/TSM--TECHNOVA_2026-🥉_3RD_PLACE-CD7F32?style=for-the-badge&labelColor=24292e"/>
 <br/>
 <sub>AI Innovation Challenge · TSM</sub>
@@ -154,6 +151,7 @@ An AI-powered clinical decision-support system using LLaMA.
 | 🔵 **NPTEL** | Internet of Things |
 
 </div>
+
 
 ## 📈 GitHub Statistics
 
