@@ -162,6 +162,7 @@ An AI-powered clinical decision-support system using LLaMA.
 </table>
 
 
+
 ## 🌐 Let's Connect
 
 <p align="center">
@@ -183,5 +184,6 @@ An AI-powered clinical decision-support system using LLaMA.
 </p>
 
 <p align="center">
-  <sub>AI & ML • Generative AI • Intelligent Systems</sub>
+  <i>"Dream in ideas. Build with intelligence. Create with purpose."</i>
 </p>
+
