@@ -131,21 +131,21 @@ My interests and experience span **Generative AI, Agentic AI, Large Language Mod
 
 
 ## 💻 LeetCode Profile
+
 <table width="100%">
 <tr>
 <td width="50%" align="center">
   <a href="https://leetcode.com/u/YUVASHRI_01/">
-    <img src="https://leetcard.jacoblin.cool/YUVASHRI_01?theme=dark&font=Fira%20Code&ext=heatmap&animation=true" width="100%" alt="LeetCode Statistics"/>
+    <img src="https://leetcard.jacoblin.cool/YUVASHRI_01?theme=dark&font=Fira%20Code&ext=heatmap&animation=true&cache=0" width="100%" alt="Live LeetCode Statistics"/>
   </a>
 </td>
 <td width="50%" align="center">
   <a href="https://leetcode.com/u/YUVASHRI_01/">
-    <img src="https://leetcode-badge-showcase.vercel.app/api?username=YUVASHRI_01&animated=true&theme=dark&limit=6" width="100%" alt="Animated LeetCode Achievement Badges"/>
+    <img src="https://leetcode-badge-showcase.vercel.app/api?username=YUVASHRI_01&animated=true&theme=dark&limit=6" width="100%" alt="6 Animated LeetCode Badges"/>
   </a>
 </td>
 </tr>
 </table>
-
 
 
 ## 🌐 Let's Connect
